@@ -361,7 +361,7 @@
                 محمود العسيلي (Mahmoud El Esseily)
               </p>
               <p id="audio-source-badge" class="text-[10px] text-[#d4af37]/85 mt-1 tracking-wide">
-                File: tararam.m4a / tararam.mp3
+                File: tararam.mp4 / tararam.m4a / tararam.mp3
               </p>
             </div>
 
@@ -743,7 +743,7 @@
     }
 
     // Audio
-    const DEFAULT_AUDIO_SOURCES = ['tararam.m4a', 'tararam.mp3', 'kelma.m4a', 'Kelma.m4a.mp4', 'kelma.mp3'];
+    const DEFAULT_AUDIO_SOURCES = ['tararam.mp4', 'tararam.m4a.mp4', 'tararam.m4a', 'tararam.mp3', 'kelma.m4a', 'Kelma.m4a.mp4', 'kelma.mp3'];
     let sourceIdx = 0;
     let customAudio = new Audio(DEFAULT_AUDIO_SOURCES[0]);
     customAudio.loop = true;
@@ -776,7 +776,7 @@
           bindAudio(customAudio, next);
         } else {
           kelmaMissing = true;
-          document.getElementById('audio-source-badge').textContent = 'Put tararam.mp3 or tararam.m4a next to index.html';
+          document.getElementById('audio-source-badge').textContent = 'Put tararam.mp4, tararam.m4a, or tararam.mp3 next to index.html';
         }
       });
     }
